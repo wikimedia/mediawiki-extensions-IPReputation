@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"ipreputation-desc": "Parmete de recuperar e rejistrar dati so ła reputasion dei IP e de agir in baxe a sti dati.",
+	"ipreputation-blocked-ip-reputation": "L’indiriso IP che te si drio doparar el xe stà blocà parché el par che’l sia stà doparà da poco par atività abuxive.",
+	"abusefilter-edit-builder-vars-ip-reputation-tunnel-operators": "Łista dei operatori de tunel asosià a l’IP doparà da l’utensa ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-risk-types": "Łista dei risi asosià a l’IP doparà da l’utensa ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-proxies": "Łista dei servisi proxy asosià a l’IP doparà da l’utensa ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-behaviors": "Łista dei conportamenti asosià a l’IP doparà da l’utensa ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-count": "Nùmaro de client asosià a l’IP doparà da l’utensa ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-ipoid-known": "Se el servisio IPoid el conose l’IP doparà da l’utensa ($1)"
+}
