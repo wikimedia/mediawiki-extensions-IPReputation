@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dj"
+		]
+	},
+	"ipreputation-desc": "Lehetővé teszi az IP-címek megbízhatóságára vonatkozó adatok lekérését, naplózását és az ezek alapján történő intézkedést.",
+	"ipreputation-blocked-ip-reputation": "Az általad jelenleg használt IP-címet blokkolták, mert vélhetően nemrég visszaélésre használták.",
+	"abusefilter-edit-builder-vars-ip-reputation-tunnel-operators": "A felhasználó által használt IP-címhez kapcsolódó alagútszolgáltatók listája ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-risk-types": "A felhasználó által használt IP-címhez kapcsolódó kockázatok listája ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-proxies": "A felhasználó által használt IP-címhez kapcsolódó proxyszolgáltatások listája ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-behaviors": "A felhasználó által használt IP-címhez kapcsolódó viselkedésminták listája ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-count": "A felhasználó által használt IP-címhez kapcsolódó kliensek száma ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-ipoid-known": "Ismeri-e az IPoid szolgáltatás a felhasználó által használt IP-címet ($1)"
+}
