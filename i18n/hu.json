@@ -1,0 +1,9 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dj"
+		]
+	},
+	"ipreputation-desc": "Lehetővé teszi az IP-címek megbízhatóságára vonatkozó adatok lekérését, naplózását és az ezek alapján történő intézkedést.",
+	"ipreputation-blocked-ip-reputation": "Az általad jelenleg használt IP-címet blokkolták, mert vélhetően nemrég visszaélésre használták."
+}
