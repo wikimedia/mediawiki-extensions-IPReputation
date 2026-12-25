@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"ipreputation-desc": "IP ساکھ ڈیٹا گھݨ، لاگ کرݨ تے اوندے تے عمل کرݨ کیتے رسائی ݙیوو۔",
+	"ipreputation-blocked-ip-reputation": "جیڑھا IP پتہ تسیں ہݨ ورتیندے پئے ہو او بلاک کر ݙتا گیا ہے کیوں جو ایہ سمجھیا ویندا ہے جو ایہ حالیہ وچ ہک کھلا پراکسی ہا، اتے ایہنُوں ٻیاں ویکیاں تے شراکت کرݨ توں روکیا ونڄ سڳدا ہے۔ IP پتے خودکار طور تے بلاک کر ݙتے ویندن جݙاں ہک عالمی IP بلاک بݨایا ویندا ہے۔ ایہ IP پتہ عالمی بلاک دے حصے دے طور تے بلاک کیتا گیا ہے اتے ایہنُوں صرف مقامی طور تے بلاک ناں کر کے نرمی ݙتی ونڄ سڳدی ہے، جیڑھا مقامی منتظم کر سڳدے ہن۔",
+	"abusefilter-edit-builder-vars-ip-reputation-tunnel-operators": "صارف ولوں ورتے ونڄݨ آلے IP نال جڑے سرنگ آپریٹراں دی فہرست ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-risk-types": "صارف ولوں ورتے ونڄݨ آلے IP نال جڑے خطراں دی فہرست ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-proxies": "صارف ولوں ورتے ونڄݨ آلے IP نال جڑیاں پراکسی خدمتاں دی فہرست ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-behaviors": "صارف ولوں ورتے ونڄݨ آلے IP نال جڑے روییاں دی فہرست ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-client-count": "صارف ولوں ورتے ونڄݨ آلے IP نال جڑے کلائنٹاں دی تعداد ($1)",
+	"abusefilter-edit-builder-vars-ip-reputation-ipoid-known": "آیا صارف ولوں ورتیا ونڄݨ آلا IP، IPoid خدمت کوں معلوم ہے ($1)"
+}
